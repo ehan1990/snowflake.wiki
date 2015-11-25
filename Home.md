@@ -1,5 +1,11 @@
-Welcome to the snowflake wiki!
+## Welcome to the snowflake wiki!
 
-Python dependencies
+#### Python dependencies
 * python-dev
-* 
+* python-pip
+* flask
+* flask-login
+* flask-cors
+* Blueprints
+
+#### Angular dependencies
