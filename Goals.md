@@ -7,3 +7,7 @@
 * user can share the api to the public
 
 * user can create an account and login 
+
+* user can manager their api collections, include add, edit, delete, record, import, export.
+
+optional: test
