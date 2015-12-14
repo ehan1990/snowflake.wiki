@@ -8,4 +8,8 @@
 * flask-cors
 * Blueprints
 
+to setup python env, do the following:
+cd src/script
+sudo ./setup.sh
+
 #### Angular dependencies
