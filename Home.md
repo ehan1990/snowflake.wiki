@@ -8,8 +8,10 @@
 * flask-cors
 * Blueprints
 
-to setup python env, do the following:
-cd src/script
-sudo ./setup.sh
+to setup python env, do the following: <br>
+`cd src/script` <br>
+`sudo ./setup.sh` <br>
+
+then, try going to src/ and run: ./run_snow.sh
 
 #### Angular dependencies
